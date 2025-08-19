@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GFI Styling</title>
+  <link rel="shortcut icon" href="assetes/img/logo.ico" type="image/x-icon">
+  <link rel="stylesheet" href="GFIStyling.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+NSW:wght@200;400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">✨ GFI Styling ✨</div>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#alejaAI">AlejaAI</a></li>
+        <li><a href="#marcas">Marcas</a></li>
+        <li><a href="#redes">Redes Sociales</a></li>
+        <li><a href="#estilos">Estilos GFI</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Inicio -->
+    <section id="inicio" class="section">
+      <h1>Bienvenidos a GFI Styling</h1>
+      <p>Moda, creatividad y tecnología se unen para realzar tu estilo único.</p>
+    </section>
+
+    <!-- AlejaAI -->
+    <section id="alejaAI" class="section">
+      <h2>AlejaAI</h2>
+      <p>Tu asistente de moda inteligente. Te ayudará a elegir combinaciones, colores y estilos que se adapten a ti.</p>
+      <img src="assetes/img/alejaai.jpg" alt="AlejaAI" class="section-img">
+    </section>
+
+    <!-- Marcas -->
+    <section id="marcas" class="section">
+      <h2>Marcas</h2>
+      <div class="brands">
+        <div class="brand-card">Marca 1</div>
+        <div class="brand-card">Marca 2</div>
+        <div class="brand-card">Marca 3</div>
+      </div>
+    </section>
+
+    <!-- Redes Sociales -->
+    <section id="redes" class="section">
+      <h2>Redes Sociales</h2>
+      <div class="social-links">
+        <a href="#" target="_blank">📸 Instagram</a>
+        <a href="#" target="_blank">📘 Facebook</a>
+        <a href="#" target="_blank">🎥 TikTok</a>
+      </div>
+    </section>
+
+    <!-- Estilos GFI -->
+    <section id="estilos" class="section">
+      <h2>Estilos GFI</h2>
+      <div class="styles-gallery">
+        <img src="assetes/img/estilo1.jpg" alt="Estilo 1">
+        <img src="assetes/img/estilo2.jpg" alt="Estilo 2">
+        <img src="assetes/img/estilo3.jpg" alt="Estilo 3">
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("menu-toggle").addEventListener("click", function() {
+      document.getElementById("nav-links").classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
